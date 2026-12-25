@@ -989,3 +989,21 @@ p {
     border-radius: 12px;
     margin: 15px 0;
 }
+.icone-flottante {
+    width: 22px;
+    height: 22px;
+    color: #6D28D9;
+    flex-shrink: 0;
+}
+
+.flottant {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #FFFFFF;
+    color: #333333;
+    padding: 14px 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    font-weight: 600;
+}
