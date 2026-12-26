@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RALISON — Restaurant Grillades à Andapa, Madagascar</title>
+  <meta name="description" content="RALISON, restaurant de grillades au feu de bois à Andapa, Madagascar. Côte de zébu braisée, brochettes, poulet gasy, tilapia braisé. Commandez sur WhatsApp au +261 32 87 198 46.">
+  <meta name="theme-color" content="#fafaf9">
+
+  <!-- Typographie moderne Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+  <!-- ========================================================================
+       Variables a personnaliser rapidement dans ce fichier :
+       - Nom              : RALISON
+       - Ville            : ANDAPA, MADAGASCAR
+       - Plat star        : Cote de Zebu braisee — 18 000 Ar
+       - WhatsApp         : +261328719846 (liens wa.me/261328719846)
+       ======================================================================== -->
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-logo" href="#accueil" aria-label="RALISON — Retour en haut">
+        <span>RALISON</span><span class="brand-dot" aria-hidden="true">.</span>
+        <span class="brand-meta">Grillades · Andapa</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#carte">La carte</a>
+        
+        <a href="#horaires">Horaires</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          class="btn btn-primary btn-sm nav-cta"
+          href="https://wa.me/261328719846?text=Bonjour%20RALISON%2C%20je%20souhaite%20passer%20une%20commande."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <!-- Icone commande / sac -->
+          <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span>Commander</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Ouvrir le menu"
+        >
+          <svg class="icon icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <div class="container">
+        <nav class="mobile-menu-links" aria-label="Navigation mobile">
+          <a href="#carte">La carte</a>
+          
+          <a href="#horaires">Horaires et accès</a>
+        </nav>
+        <a
+          class="btn btn-primary btn-full"
+          href="https://wa.me/261328719846?text=Bonjour%20RALISON%2C%20je%20souhaite%20passer%20une%20commande."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span>Commander sur WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="accueil">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow hero-anim" style="--d: 0ms;">
+            <!-- Icone carte / localisation -->
+            <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Andapa, Madagascar</span>
+            <span class="eyebrow-sep" aria-hidden="true"></span>
+            <span class="eyebrow-sub">Grillades au feu de bois</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="line-mask"><span class="line-inner" style="--d: 70ms;">La braise authentique</span></span>
+            <span class="line-mask"><span class="line-inner" style="--d: 150ms;">au cœur <span class="hero-title-accent">d'Andapa.</span></span></span>
+          </h1>
+
+          <p class="hero-lead hero-anim" style="--d: 240ms;">
+            Zébu local, volaille fermière et poisson entier grillés à la commande sur charbon de bois, relevés aux épices de la région Sava et servis chauds.
+          </p>
+
+          <div class="hero-actions hero-anim" style="--d: 320ms;">
+            <a
+              class="btn btn-primary btn-lg btn-animated btn-cta-pulse"
+              href="https://wa.me/261328719846?text=Bonjour%20RALISON%2C%20je%20souhaite%20commander%20une%20C%C3%B4te%20de%20z%C3%A9bu%20brais%C3%A9e%20(18%20000%20Ar)."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <!-- Icone commande WhatsApp -->
+              <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              <span>Commander sur WhatsApp</span>
+              <svg class="icon icon-shift-right" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+
+            <a class="btn btn-outline-dark btn-lg btn-animated" href="#carte">
+              <span>Voir la carte</span>
+              <svg class="icon icon-shift-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <polyline points="19 12 12 19 5 12"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <dl class="hero-metrics hero-anim" style="--d: 410ms;">
+            <div class="hero-metric">
+              <dt>Téléphone</dt>
+              <dd class="tabular">
+                <a href="tel:+261328719846">
+                  <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                  <span>+261 32 87 198 46</span>
+                </a>
+              </dd>
+            </div>
+            <div class="hero-metric">
+              <dt>Préparation</dt>
+              <dd class="tabular">20 min · Fait minute</dd>
+            </div>
+            <div class="hero-metric">
+              <dt>Satisfaction</dt>
+              <dd class="tabular">4,9 / 5 · Clients certifiés</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual hero-visual-anim">
+          <figure class="hero-media">
+            <div class="hero-media-frame">
+              <img
+                id="hero-parallax-img"
+                src="assets/hero-grill.jpg"
+                alt="Côte de zébu grillée sur charbon de bois incandescent chez RALISON à Andapa"
+                width="1200"
+                height="960"
+                loading="eager"
+              >
+            </div>
+
+            <div class="hero-live-badge" aria-label="Service quotidien midi et soir">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>Cuisson au feu de bois · 7j/7</span>
+            </div>
+          </figure>
+
+          <!-- Carte flottante plate du plat signature -->
+          <a
+            class="hero-float-card hero-float-anim"
+            style="--d: 520ms;"
+            href="https://wa.me/261328719846?text=Bonjour%20RALISON%2C%20je%20souhaite%20commander%20une%20C%C3%B4te%20de%20z%C3%A9bu%20brais%C3%A9e%20(18%20000%20Ar)."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="hero-float-info">
+              <span class="hero-signature-label">Plat signature</span>
+              <span class="hero-signature-name">Côte de zébu braisée</span>
+              <span class="hero-signature-sub">Sauce poivre vert · Plantains · Achards</span>
+            </div>
+            <div class="hero-float-cta">
+              <span class="hero-signature-price tabular">18 000 Ar</span>
+              <span class="hero-float-action">
+                <span>Commander</span>
+                <svg class="icon icon-shift-diag" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GRILLE BENTO DE 6 PLATS PHARES ==================== -->
+    <section class="section" id="carte">
+      <div class="container">
+        <div class="section-header-row" data-reveal>
+          <div class="section-header" style="margin-bottom: 0;">
+            <span class="section-kicker">
+              <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path>
+              </svg>
+              <span>La carte grillades</span>
+            </span>
+            <h2 class="section-title">Six plats phares passés sur la braise</h2>
+          </div>
+          <p class="section-lead">
+            Tous nos plats sont servis chauds avec riz local ou bananes plantains grillées, achards croquants et sauce piment maison.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Plat 1 (Vedette — large sombre) -->
+          <article class="bento-card bento-card-featured" data-reveal="left" style="--d: 0ms;">
+            <div class="bento-card-media">
+              <span class="dish-tag dish-tag-brand">Plat signature</span>
+              <img
+                src="assets/plat-zebu.jpg"
+                alt="Côte de zébu braisée tranchée avec sauce au poivre vert de Sava, bananes plantains et achards"
+                width="960"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="bento-card-body">
+              <div class="bento-card-head">
+                <h3 class="bento-card-title">Côte de zébu braisée</h3>
+                <span class="bento-card-price tabular">18 000 Ar</span>
+              </div>
+              <p class="bento-card-desc">
+                Pièce généreuse de zébu local saisie au charbon de bois, tranchée à la demande. Servie avec une sauce au poivre vert de la région Sava, bananes plantains dorées et achards de légumes.
+              </p>
+              <div class="bento-card-footer">
+                <span class="bento-side-note">Accompagnement inclus</span>
+                <a
+                  class="order-link"
+                  href="https://wa.me/261328719846?text=Bonjour%20RALISON%2C%20je%20commande%20%3A%201x%20C%C3%B4te%20de%20z%C3%A9bu%20brais%C3%A9e%20(18%20000%20Ar)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                  </svg>
+                  <span>Commander</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Plat 2 -->
+          <article class="bento-card bento-card-tall" data-reveal="right" style="--d: 90ms;">
+            <div class="bento-card-media">
+              <span class="dish-tag">Incontournable</span>
+              <img
+                src="assets/plat-brochettes.jpg"
+                alt="Brochettes de zébu grillées servies avec oignons rouges, citron vert et sauce piment"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="bento-card-body">
+              <div class="bento-card-head">
+                <h3 class="bento-card-title">Brochettes de zébu</h3>
+                <span class="bento-card-price tabular">12 000 Ar</span>
+              </div>
+              <p class="bento-card-desc">
+                Quatre brochettes tendres marinées à l'ail et au gingembre, grillées à feu vif avec oignons rouges, citron vert et piment maison.
+              </p>
+              <div class="bento-card-footer">
+                <span class="bento-side-note">4 pièces</span>
+                <a
+                  class="order-link"
+                  href="https://wa.me/261328719846?text=Bonjour%20RALISON%2C%20je%20commande%20%3A%201x%20Brochettes%20de%20z%C3%A9bu%20(12%20000%20Ar)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                  </svg>
+                  <span>Commander</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Plat 3 -->
+          <article class="bento-card bento-card-third" data-reveal="scale" style="--d: 0ms;">
+            <div class="bento-card-media">
+              <img
+                src="assets/plat-poulet.jpg"
+                alt="Demi-poulet gasy braisé à la peau dorée avec rougail tomate et citron"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="bento-card-body">
+              <div class="bento-card-head">
+                <h3 class="bento-card-title">Demi-poulet gasy braisé</h3>
+                <span class="bento-card-price tabular">15 000 Ar</span>
+              </div>
+              <p class="bento-card-desc">
+                Volaille fermière marinée aux herbes locales et citronnelle, peau croustillante au feu de bois, servie avec rougail tomate.
+              </p>
+              <div class="bento-card-footer">
+                <span class="bento-side-note">Rougail maison</span>
+                <a
+                  class="order-link"
+                  href="https://wa.me/261328719846?text=Bonjour%20RALISON%2C%20je%20commande%20%3A%201x%20Demi-poulet%20gasy%20brais%C3%A9%20(15%20000%20Ar)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                  </svg>
+                  <span>Commander</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Plat 4 -->
+          <article class="bento-card bento-card-third" data-reveal="scale" style="--d: 90ms;">
+            <div class="bento-card-media">
+              <span class="dish-tag">Pêche locale</span>
+              <img
+                src="assets/plat-tilapia.jpg"
+                alt="Tilapia entier braisé au charbon de bois avec gingembre, citron vert et achards"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="bento-card-body">
+              <div class="bento-card-head">
+                <h3 class="bento-card-title">Tilapia braisé entier</h3>
+                <span class="bento-card-price tabular">16 000 Ar</span>
+              </div>
+              <p class="bento-card-desc">
+                Poisson entier incisé et farci au gingembre, ail et herbes fraîches, grillé doucement pour une chair fondante et dorée.
+              </p>
+              <div class="bento-card-footer">
+                <span class="bento-side-note">Achards et citron vert</span>
+                <a
+                  class="order-link"
+                  href="https://wa.me/261328719846?text=Bonjour%20RALISON%2C%20je%20commande%20%3A%201x%20Tilapia%20brais%C3%A9%20entier%20(16%20000%20Ar)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                  </svg>
+                  <span>Commander</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Plat 5 -->
+          <article class="bento-card bento-card-third" data-reveal="scale" style="--d: 180ms;">
+            <div class="bento-card-media">
+              <img
+                src="assets/plat-porc.jpg"
+                alt="Côtes de porc braisées et laquées au miel de Sava et poivre concassé"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="bento-card-body">
+              <div class="bento-card-head">
+                <h3 class="bento-card-title">Côtes de porc laquées</h3>
+                <span class="bento-card-price tabular">17 000 Ar</span>
+              </div>
+              <p class="bento-card-desc">
+                Travers lentement grillés puis laqués au miel sauvage et poivre noir concassé, servis avec sauce poivrée et riz chaud.
+              </p>
+              <div class="bento-card-footer">
+                <span class="bento-side-note">Miel de Sava</span>
+                <a
+                  class="order-link"
+                  href="https://wa.me/261328719846?text=Bonjour%20RALISON%2C%20je%20commande%20%3A%201x%20C%C3%B4tes%20de%20porc%20laqu%C3%A9es%20(17%20000%20Ar)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                  </svg>
+                  <span>Commander</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Plat 6 (Large horizontal) -->
+          <article class="bento-card bento-card-wide" data-reveal="left" style="--d: 0ms;">
+            <div class="bento-card-media">
+              <span class="dish-tag">Direct du gril</span>
+              <img
+                src="assets/hero-grill.jpg"
+                alt="Entrecôte de zébu épaisse grillée sur grille en fonte au-dessus des braises ardentes"
+                width="960"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="bento-card-body">
+              <div class="bento-card-head">
+                <h3 class="bento-card-title">Entrecôte de zébu au feu</h3>
+                <span class="bento-card-price tabular">19 000 Ar</span>
+              </div>
+              <p class="bento-card-desc">
+                Pièce épaisse saisie directement au-dessus des braises ardentes, assaisonnée au gros sel et poivre noir concassé de Madagascar. Cuisson au choix, servie avec riz chaud et achards.
+              </p>
+              <div class="bento-card-footer">
+                <span class="bento-side-note">Cuisson à la demande</span>
+                <a
+                  class="order-link"
+                  href="https://wa.me/261328719846?text=Bonjour%20RALISON%2C%20je%20commande%20%3A%201x%20Entrec%C3%B4te%20de%20z%C3%A9bu%20au%20feu%20(19%20000%20Ar)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                  </svg>
+                  <span>Commander</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tuile CTA de conversion -->
+          <aside class="bento-cta-tile" aria-label="Commande rapide WhatsApp" data-reveal="right" style="--d: 100ms;">
+            <div>
+              <span class="bento-cta-kicker">Commande directe</span>
+              <h3 class="bento-cta-title">Prêt à déguster en 20 minutes.</h3>
+              <p class="bento-cta-text">
+                Envoyez votre choix sur WhatsApp : nous lançons la braise dès confirmation pour un retrait chaud ou une table réservée.
+              </p>
+            </div>
+            <div>
+              <a
+                class="btn btn-dark btn-full"
+                href="https://wa.me/261328719846?text=Bonjour%20RALISON%2C%20je%20souhaite%20commander%20et%20r%C3%A9server%20pour%20aujourd%27hui."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                <span>Commander sur WhatsApp</span>
+              </a>
+              <p class="bento-cta-sub tabular">
+                <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <span>Réponse rapide : +261 32 87 198 46</span>
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3 AVIS CLIENTS CERTIFIES ==================== -->
+    
+
+    <!-- ==================== HORAIRES CLAIRS & CONTACT ==================== -->
+    <section class="section" id="horaires">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-kicker">Informations pratiques</span>
+          <h2 class="section-title">Horaires d'ouverture et contact direct</h2>
+        </div>
+
+        <div class="info-grid">
+          <!-- Horaires -->
+          <div class="hours-card" data-reveal="left" style="--d: 0ms;">
+            <div class="hours-card-head">
+              <h3 class="hours-card-title">
+                <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                <span>Horaires de la semaine</span>
+              </h3>
+              <span class="status-pill" id="open-status">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="open-status-text">Ouvert midi et soir</span>
+              </span>
+            </div>
+
+            <table class="hours-table" aria-label="Horaires d'ouverture du restaurant RALISON">
+              <tbody>
+                <tr data-days="1,2,3,4">
+                  <th scope="row">Lundi – Jeudi</th>
+                  <td class="tabular">11h30 – 14h30 · 18h00 – 21h30</td>
+                </tr>
+                <tr data-days="5,6">
+                  <th scope="row">Vendredi – Samedi</th>
+                  <td class="tabular">11h30 – 15h00 · 18h00 – 22h30</td>
+                </tr>
+                <tr data-days="0">
+                  <th scope="row">Dimanche</th>
+                  <td class="tabular">12h00 – 15h30 · 18h00 – 21h00</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <p class="hours-note">
+              Heure locale de Madagascar (UTC+3). Dernière prise de commande 30 minutes avant la fermeture. Pour les groupes de plus de 6 personnes, merci de prévenir sur WhatsApp.
+            </p>
+          </div>
+
+          <!-- Contact & Carte -->
+          <div class="contact-card" data-reveal="right" style="--d: 100ms;">
+            <div>
+              <h3 class="contact-card-title">Nous trouver à Andapa</h3>
+              <p class="contact-card-sub">
+                Commandez à l'avance ou appelez-nous directement pour vérifier la disponibilité des pièces du jour.
+              </p>
+
+              <ul class="contact-list">
+                <li class="contact-item">
+                  <span class="contact-icon-box" aria-hidden="true">
+                    <!-- Icone carte / localisation -->
+                    <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon>
+                      <line x1="8" y1="2" x2="8" y2="18"></line>
+                      <line x1="16" y1="6" x2="16" y2="22"></line>
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact-item-label">Adresse</span>
+                    <span class="contact-item-value">Centre-ville, Andapa 205, Région Sava, Madagascar</span>
+                    <a
+                      class="contact-item-link"
+                      href="https://www.google.com/maps/search/?api=1&query=Andapa%2C+Madagascar"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span>Ouvrir sur la carte</span>
+                      <svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="7" y1="17" x2="17" y2="7"></line>
+                        <polyline points="7 7 17 7 17 17"></polyline>
+                      </svg>
+                    </a>
+                  </div>
+                </li>
+
+                <li class="contact-item">
+                  <span class="contact-icon-box" aria-hidden="true">
+                    <!-- Icone telephone -->
+                    <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact-item-label">Téléphone &amp; WhatsApp</span>
+                    <a class="contact-item-value tabular" href="tel:+261328719846">+261 32 87 198 46</a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="contact-actions">
+              <a
+                class="btn btn-primary btn-full"
+                href="https://wa.me/261328719846?text=Bonjour%20RALISON%2C%20je%20souhaite%20passer%20une%20commande."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                <span>Commander sur WhatsApp</span>
+              </a>
+              <a class="btn btn-outline-dark" href="tel:+261328719846">
+                <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <span>Appeler</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand-logo" href="#accueil">
+            <span>RALISON</span><span class="brand-dot" aria-hidden="true">.</span>
+          </a>
+          <p>Restaurant de grillades au feu de bois — Andapa, Madagascar</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Navigation pied de page">
+          <a href="#carte">La carte</a>
+          
+          <a href="#horaires">Horaires</a>
+          <a class="tabular" href="tel:+261328719846">+261 32 87 198 46</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>2026 RALISON. Tous droits réservés.</span>
+        <span>Commandes sur place et à emporter à Andapa.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Barre de conversion mobile fixe -->
+  <div class="mobile-sticky-bar" aria-label="Actions rapides">
+    <a class="btn btn-outline-dark" href="tel:+261328719846" aria-label="Appeler RALISON">
+      <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+      <span>Appeler</span>
+    </a>
+    <a
+      class="btn btn-primary"
+      href="https://wa.me/261328719846?text=Bonjour%20RALISON%2C%20je%20souhaite%20passer%20une%20commande."
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+      </svg>
+      <span>Commander sur WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- Scripts legers : menu mobile et statut d'ouverture (heure d'Andapa, UTC+3) -->
+  <script>
+    (function () {
+      var toggle = document.getElementById("nav-toggle");
+      var menu = document.getElementById("mobile-menu");
+
+      if (toggle && menu) {
+        toggle.addEventListener("click", function () {
+          var isOpen = toggle.getAttribute("aria-expanded") === "true";
+          toggle.setAttribute("aria-expanded", String(!isOpen));
+          toggle.setAttribute("aria-label", isOpen ? "Ouvrir le menu" : "Fermer le menu");
+          menu.classList.toggle("is-open", !isOpen);
+        });
+
+        menu.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            toggle.setAttribute("aria-expanded", "false");
+            toggle.setAttribute("aria-label", "Ouvrir le menu");
+            menu.classList.remove("is-open");
+          });
+        });
+      }
+
+      // Barre de progression, etat de la navbar et parallaxe subtile du hero
+      var progressBar = document.getElementById("scroll-progress");
+      var navHeader = document.querySelector(".site-header");
+      var heroParallaxImg = document.getElementById("hero-parallax-img");
+      var heroSection = document.getElementById("accueil");
+      var prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var ticking = false;
+
+      function updateScrollUI() {
+        var scrollTop = window.pageYOffset || document.documentElement.scrollTop || 0;
+        var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        var progress = docHeight > 0 ? Math.min(Math.max(scrollTop / docHeight, 0), 1) : 0;
+
+        if (progressBar) {
+          progressBar.style.transform = "scaleX(" + progress + ")";
+        }
+        if (navHeader) {
+          navHeader.classList.toggle("is-scrolled", scrollTop > 12);
+        }
+        if (!prefersReduced && heroParallaxImg && heroSection) {
+          var heroHeight = heroSection.offsetHeight || 700;
+          if (scrollTop <= heroHeight) {
+            var offset = Math.round(scrollTop * 0.14 * 10) / 10;
+            heroParallaxImg.style.transform = "translate3d(0, " + offset + "px, 0) scale(1.08)";
+          }
+        }
+        ticking = false;
+      }
+
+      window.addEventListener("scroll", function () {
+        if (!ticking) {
+          window.requestAnimationFrame(updateScrollUI);
+          ticking = true;
+        }
+      }, { passive: true });
+      updateScrollUI();
+
+      // Lien actif dans la navigation selon la section visible
+      var navLinks = document.querySelectorAll(".nav-links a[href^='#']");
+      var trackedSections = ["carte", "avis", "horaires"]
+        .map(function (id) { return document.getElementById(id); })
+        .filter(Boolean);
+
+      if (navLinks.length && trackedSections.length && "IntersectionObserver" in window) {
+        var navObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var activeId = "#" + entry.target.id;
+              navLinks.forEach(function (link) {
+                link.classList.toggle("is-active", link.getAttribute("href") === activeId);
+              });
+            }
+          });
+        }, { rootMargin: "-40% 0px -50% 0px", threshold: 0 });
+
+        trackedSections.forEach(function (sec) { navObserver.observe(sec); });
+      }
+
+      // Animation compteur sur la note moyenne (4,9)
+      function animateCounter(el) {
+        var target = parseFloat(el.getAttribute("data-count"));
+        if (isNaN(target) || el.getAttribute("data-counted") === "true") return;
+        el.setAttribute("data-counted", "true");
+
+        var duration = 900;
+        var startTime = null;
+
+        function step(ts) {
+          if (!startTime) startTime = ts;
+          var t = Math.min((ts - startTime) / duration, 1);
+          var eased = 1 - Math.pow(1 - t, 3);
+          var current = (target * eased).toFixed(1).replace(".", ",");
+          el.textContent = current;
+          if (t < 1) {
+            window.requestAnimationFrame(step);
+          } else {
+            el.textContent = target.toFixed(1).replace(".", ",");
+          }
+        }
+
+        window.requestAnimationFrame(step);
+      }
+
+      // Apparition directionnelle claire des sections au defilement
+      var revealTargets = document.querySelectorAll("[data-reveal]");
+
+      if (prefersReduced || !("IntersectionObserver" in window)) {
+        revealTargets.forEach(function (el) { el.classList.add("is-visible"); });
+      } else {
+        var observer = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              var counter = entry.target.querySelector("[data-count]");
+              if (counter) animateCounter(counter);
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: "0px 0px -36px 0px" });
+
+        revealTargets.forEach(function (el) { observer.observe(el); });
+      }
+
+      // Indication d'ouverture basee sur le fuseau horaire de Madagascar (Indian/Antananarivo, UTC+3)
+      try {
+        var now = new Date();
+        var fmt = new Intl.DateTimeFormat("en-GB", {
+          timeZone: "Indian/Antananarivo",
+          weekday: "short",
+          hour: "2-digit",
+          minute: "2-digit",
+          hour12: false
+        });
+        var parts = fmt.formatToParts(now);
+        var map = {};
+        parts.forEach(function (p) { map[p.type] = p.value; });
+
+        var dayIndexMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+        var day = dayIndexMap[map.weekday];
+        var minutes = parseInt(map.hour, 10) * 60 + parseInt(map.minute, 10);
+
+        var rows = document.querySelectorAll(".hours-table tr[data-days]");
+        rows.forEach(function (row) {
+          var days = row.getAttribute("data-days").split(",").map(Number);
+          if (days.indexOf(day) !== -1) {
+            row.classList.add("is-today");
+          }
+        });
+
+        var schedule = {
+          0: [[720, 930], [1080, 1260]],  // Dim : 12h00-15h30 / 18h00-21h00
+          1: [[690, 870], [1080, 1290]],  // Lun : 11h30-14h30 / 18h00-21h30
+          2: [[690, 870], [1080, 1290]],
+          3: [[690, 870], [1080, 1290]],
+          4: [[690, 870], [1080, 1290]],
+          5: [[690, 900], [1080, 1350]],  // Ven : 11h30-15h00 / 18h00-22h30
+          6: [[690, 900], [1080, 1350]]   // Sam
+        };
+
+        var ranges = schedule[day] || [];
+        var isOpenNow = ranges.some(function (r) { return minutes >= r[0] && minutes < r[1]; });
+        var pill = document.getElementById("open-status");
+        var text = document.getElementById("open-status-text");
+
+        if (pill && text) {
+          pill.classList.add(isOpenNow ? "is-open" : "is-closed");
+          text.textContent = isOpenNow ? "Ouvert actuellement" : "Fermé actuellement";
+        }
+      } catch (err) {
+        // Garde le libelle statique si Intl.DateTimeFormat n'est pas disponible
+      }
+    })();
+  </script>
+</body>
+</html>
